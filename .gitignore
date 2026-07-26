@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+results_*_sim.json
+manifest_sim.json
+run_log.txt
+.qiskit/
+*.egg-info/

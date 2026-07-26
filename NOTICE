@@ -1,0 +1,8 @@
+The reproduction scripts, plant models, baselines, campaign harness, and result
+records in this repository are MIT licensed. The TrueLoop runtime they drive is
+proprietary software accessed as a hosted service; it is not included in, nor
+derivable from, this repository. The runtime is reached only over HTTP as a
+black box (session start / step / end); no update law, controller mechanics, or
+internal state appears here.
+
+Evaluation keys: https://trueloopcompute.com
